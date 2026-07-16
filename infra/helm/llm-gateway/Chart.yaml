@@ -1,0 +1,6 @@
+apiVersion: v2
+name: llm-gateway
+description: OpenAI-compatible LLM gateway (LiteLLM) — routes to local Ollama, optional hosted fallback
+type: application
+version: 0.1.0
+appVersion: "main-stable"

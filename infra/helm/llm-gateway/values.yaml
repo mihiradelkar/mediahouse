@@ -1,0 +1,23 @@
+image:
+  repository: ghcr.io/berriai/litellm
+  tag: main-stable
+
+# Ollama runs in the same namespace, so the short service name resolves.
+localModel: qwen2.5:0.5b
+ollamaUrl: http://ollama:11434
+
+# Flip on to add a hosted provider as an automatic fallback for the "default" route.
+# Requires: kubectl -n llm create secret generic llm-gateway-hosted --from-literal=api-key=sk-...
+hostedFallback:
+  enabled: false
+  model: anthropic/claude-haiku-4-5-20251001
+  apiKeyEnv: ANTHROPIC_API_KEY
+  secretName: llm-gateway-hosted
+
+resources:
+  requests:
+    cpu: 200m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 1Gi

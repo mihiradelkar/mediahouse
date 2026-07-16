@@ -1,0 +1,17 @@
+image:
+  repository: ollama/ollama
+  tag: latest
+
+# Small enough for CPU inference on a laptop kind cluster.
+model: qwen2.5:0.5b
+
+storage:
+  size: 5Gi
+
+resources:
+  requests:
+    cpu: 500m
+    memory: 1Gi
+  limits:
+    cpu: "2"
+    memory: 3Gi
