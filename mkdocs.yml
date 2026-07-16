@@ -1,6 +1,6 @@
 site_name: MediaHouse
 site_description: An autonomous, sourced media brand — built as a distributed system on Kubernetes
-repo_url: https://github.com/CHANGEME/mediahouse
+repo_url: https://github.com/mihiradelkar/mediahouse
 theme:
   name: material
   palette:

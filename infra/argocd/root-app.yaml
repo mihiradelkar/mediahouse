@@ -9,7 +9,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/CHANGEME/mediahouse.git
+    repoURL: https://github.com/mihiradelkar/mediahouse.git
     targetRevision: main
     path: infra/argocd/apps
   destination:
