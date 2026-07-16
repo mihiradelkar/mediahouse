@@ -13,10 +13,12 @@
 - [x] Cluster created and verified (`kubectl get nodes` — 3 nodes Ready)
 - [x] Argo CD installed (note: the install manifest needs `kubectl apply --server-side`; the ApplicationSet CRD exceeds the client-side annotation limit)
 - [x] Hello chart deployed directly via Helm and verified (`MediaHouse is alive`)
-- [ ] app-of-apps applied with real repoURL; hello re-synced via Argo (exit demo — after push)
-- [ ] CI green on GitHub (docs build + helm lint)
-- [ ] MkDocs site on GitHub Pages
-- [ ] GitHub repo public, milestones (Phases 0–7 + stretch) + Phase 0/1 issues created
+- [x] app-of-apps applied with real repoURL; hello re-synced via Argo — Synced/Healthy in ~20s (exit demo ✅)
+- [x] CI green on GitHub (docs build + helm lint)
+- [x] MkDocs site live: <https://mihiradelkar.github.io/mediahouse/>
+- [x] GitHub repo public, 9 milestones + Phase 0/1 issues created
+
+**Phase 0 complete — 2026-07-16.**
 
 ## Notes / decisions
 

@@ -3,9 +3,9 @@
 Each phase is a GitHub milestone with an exit demo that must ship before moving on.
 Full detail: [docs/blueprint.md](docs/blueprint.md).
 
-- [ ] **Phase 0 — Foundations** *(in progress)*
+- [x] **Phase 0 — Foundations** *(completed 2026-07-16)*
   Monorepo, kind cluster, Argo CD, CI, docs site.
-  Exit: `git push` → Argo syncs a hello service; docs site live.
+  Exit: `git push` → Argo syncs a hello service; docs site live. ✅
 - [ ] **Phase 1 — Model serving & inference**
   Ollama + llm-gateway + streaming chat API.
   Exit: SSE chat served from the cluster.
