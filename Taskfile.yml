@@ -1,0 +1,48 @@
+version: "3"
+
+tasks:
+  cluster:up:
+    desc: Create the local multi-node kind cluster
+    cmds:
+      - kind create cluster --config infra/kind/cluster.yaml
+
+  cluster:down:
+    desc: Delete the local cluster
+    cmds:
+      - kind delete cluster --name mediahouse
+
+  argocd:install:
+    desc: Install Argo CD into the cluster
+    cmds:
+      - kubectl create namespace argocd --dry-run=client -o yaml | kubectl apply -f -
+      - kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+
+  argocd:password:
+    desc: Print the initial Argo CD admin password
+    cmds:
+      - kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d && echo
+
+  argocd:ui:
+    desc: Port-forward the Argo CD UI to https://localhost:8081
+    cmds:
+      - kubectl -n argocd port-forward svc/argocd-server 8081:443
+
+  hello:deploy:
+    desc: Deploy the hello smoke-test chart directly (pre-GitOps)
+    cmds:
+      - helm upgrade --install hello infra/helm/hello
+
+  hello:test:
+    desc: Curl the hello service via a temporary port-forward
+    cmds:
+      - kubectl port-forward svc/hello 8090:80 & sleep 2 && curl -s localhost:8090 && kill %1
+
+  docs:serve:
+    desc: Serve the docs site locally
+    cmds:
+      - pip3 install --quiet mkdocs-material && mkdocs serve
+
+  docs:build:
+    desc: Build the docs site (strict, same as CI)
+    cmds:
+      - pip3 install --quiet mkdocs-material && mkdocs build --strict

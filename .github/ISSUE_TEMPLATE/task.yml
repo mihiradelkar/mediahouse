@@ -1,0 +1,34 @@
+name: Task
+description: A unit of work within a phase
+title: "[P?] "
+labels: [task]
+body:
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      options:
+        - "0 — Foundations"
+        - "1 — Model serving"
+        - "2 — RAG & persistence"
+        - "3 — Agentic & async"
+        - "4 — MLOps & evals"
+        - "5 — Observability & scale"
+        - "6 — Go operator"
+        - "7 — Security & cloud"
+        - "Stretch — Enterprise-ization"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What & why
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of done
+      placeholder: Observable behavior, not "code written"
+    validations:
+      required: true
