@@ -34,6 +34,7 @@ The inference numbers are deliberately honest: a 0.5b model on a 2-CPU-limited p
 2. **Uncapped generation** — first end-to-end test ran 60s+ because no `max_tokens` was set; small models ramble. Gateway now defaults to 256, caps at 1024.
 3. **Argo poll latency** — image-tag changes take up to ~3 min to roll (git poll interval). Fine for now; webhooks can make it instant later.
 4. **GitOps discipline held** — the OOM fix went through git → Argo, not `kubectl edit`. The values file carries the "why" as a comment.
+5. **App-of-apps prune orphans resources without a finalizer** — deleting `hello.yaml` from git removed the *Application* but left its Deployment/Service running. Child Applications need `resources-finalizer.argocd.argoproj.io` for deletion to cascade; all app manifests now carry it.
 
 ## Deferred / follow-ups
 
