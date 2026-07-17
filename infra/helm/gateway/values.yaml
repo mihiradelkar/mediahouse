@@ -2,7 +2,7 @@
 # Once the GHCR package is public, switch repository to ghcr.io/mihiradelkar/mediahouse-gateway.
 image:
   repository: mediahouse/gateway
-  tag: dev
+  tag: 0.1.1
   pullPolicy: IfNotPresent
 
 replicaCount: 2

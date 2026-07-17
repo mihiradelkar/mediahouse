@@ -15,6 +15,8 @@ app = FastAPI(title="mediahouse-gateway", version="0.1.0")
 class ChatRequest(BaseModel):
     message: str = Field(min_length=1, max_length=8000)
     model: str | None = None
+    # CPU inference on a small model: uncapped generations can run for minutes.
+    max_tokens: int = Field(default=256, ge=1, le=1024)
 
 
 @app.get("/healthz")
@@ -39,6 +41,7 @@ async def chat(req: ChatRequest) -> StreamingResponse:
         "model": req.model or DEFAULT_MODEL,
         "messages": [{"role": "user", "content": req.message}],
         "stream": True,
+        "max_tokens": req.max_tokens,
     }
 
     async def stream():

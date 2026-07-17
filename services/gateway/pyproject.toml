@@ -1,6 +1,6 @@
 [project]
 name = "mediahouse-gateway"
-version = "0.1.0"
+version = "0.1.1"
 description = "Public API gateway: SSE streaming chat over the llm-gateway"
 requires-python = ">=3.11"
 dependencies = [
