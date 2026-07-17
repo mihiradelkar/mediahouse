@@ -1,0 +1,6 @@
+apiVersion: v2
+name: gateway
+description: Public API gateway — SSE streaming chat over llm-gateway
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

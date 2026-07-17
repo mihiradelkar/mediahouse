@@ -14,10 +14,12 @@ hostedFallback:
   apiKeyEnv: ANTHROPIC_API_KEY
   secretName: llm-gateway-hosted
 
+# LiteLLM is memory-hungry at boot: 1Gi limit gets OOMKilled (exit 137) before
+# the server binds. 2Gi observed safe.
 resources:
   requests:
     cpu: 200m
-    memory: 256Mi
+    memory: 512Mi
   limits:
-    cpu: 500m
-    memory: 1Gi
+    cpu: "1"
+    memory: 2Gi

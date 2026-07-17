@@ -1,0 +1,24 @@
+# Image is built locally and loaded into kind (task gateway:build).
+# Once the GHCR package is public, switch repository to ghcr.io/mihiradelkar/mediahouse-gateway.
+image:
+  repository: mediahouse/gateway
+  tag: dev
+  pullPolicy: IfNotPresent
+
+replicaCount: 2
+
+llmGatewayUrl: http://llm-gateway:4000
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 256Mi
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 70
