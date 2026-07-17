@@ -33,8 +33,11 @@ nav:
   - Blueprint: blueprint.md
   - Phases:
       - "Phase 0 — Foundations": phases/phase-0-foundations.md
+      - "Phase 1 — Model serving": phases/phase-1-model-serving.md
   - ADRs:
       - "ADR template": adr/0000-adr-template.md
       - "0001 — Initial tech stack": adr/0001-initial-tech-stack.md
+      - "0002 — LiteLLM as LLM gateway": adr/0002-litellm-as-llm-gateway.md
   - Journal:
       - "2026-07-16 — Kickoff": journal/2026-07-16-kickoff.md
+      - "2026-07-16 — Phase 1": journal/2026-07-16-phase-1.md

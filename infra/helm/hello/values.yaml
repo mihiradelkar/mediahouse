@@ -1,7 +1,0 @@
-replicaCount: 2
-
-image:
-  repository: hashicorp/http-echo
-  tag: "1.0"
-
-message: "MediaHouse is alive"

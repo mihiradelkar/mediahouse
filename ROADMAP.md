@@ -6,9 +6,9 @@ Full detail: [docs/blueprint.md](docs/blueprint.md).
 - [x] **Phase 0 — Foundations** *(completed 2026-07-16)*
   Monorepo, kind cluster, Argo CD, CI, docs site.
   Exit: `git push` → Argo syncs a hello service; docs site live. ✅
-- [ ] **Phase 1 — Model serving & inference**
-  Ollama + llm-gateway + streaming chat API.
-  Exit: SSE chat served from the cluster.
+- [x] **Phase 1 — Model serving & inference** *(completed 2026-07-16)*
+  Ollama + llm-gateway + streaming chat API + HPA + k6 baseline.
+  Exit: SSE chat served from the cluster. ✅
 - [ ] **Phase 2 — RAG & persistence**
   Postgres/pgvector, MinIO, source connectors, indexer, cited retrieval.
   Exit: "what happened in AI this week?" answered with citations from our own lake.

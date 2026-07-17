@@ -2,7 +2,7 @@
 
 > An autonomous, sourced media brand: an AI system that runs a niche media publication end-to-end — it ingests live sources, writes **original, cited, fact-checked** multimodal content, publishes to its own channels via agentic tools, measures engagement, and self-optimizes its editorial strategy. Built as a scalable distributed system on Kubernetes.
 
-**Status:** ✅ Phase 0 done · 🏗️ Phase 1 — model serving · [Docs site](https://mihiradelkar.github.io/mediahouse/) · [Roadmap](ROADMAP.md) · [Blueprint](docs/blueprint.md) · [ADRs](docs/adr/0001-initial-tech-stack.md)
+**Status:** ✅ Phases 0–1 done · 🏗️ Phase 2 — RAG & persistence · [Docs site](https://mihiradelkar.github.io/mediahouse/) · [Roadmap](ROADMAP.md) · [Blueprint](docs/blueprint.md) · [ADRs](docs/adr/0001-initial-tech-stack.md)
 
 ## Why
 

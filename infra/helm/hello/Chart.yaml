@@ -1,6 +1,0 @@
-apiVersion: v2
-name: hello
-description: Smoke-test workload proving the GitOps loop (deleted in Phase 1)
-type: application
-version: 0.1.0
-appVersion: "1.0"
